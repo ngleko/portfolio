@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme {
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-display: 'Space Grotesk', Inter, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  /* Thème sombre (par défaut) */
+  --color-night: #0a1325;
+  --color-deep: #0d182c;
+  --color-panel: #101c33;
+  --color-raised: #162542;
+  --color-chip: #172541;
+  --color-line: #2a3c5d;
+  --color-line-strong: #3b528d;
+  --color-ink: #f2f6ff;
+  --color-muted: #bac8e0;
+  --color-accent: #a8c0ff;
+  --color-accent-soft: #203769;
+  --color-on-accent: #09152e;
+  --color-ok: #6de5b0;
+  --color-ok-bg: #102b32;
+  --color-ok-line: #2a5656;
+  --color-ok-ink: #bdeddb;
+  --color-warn-bg: #3a2c10;
+  --color-warn-ink: #f5d58a;
+}
+
+[data-theme='light'] {
+  --color-night: #f4f6fb;
+  --color-deep: #eaeef7;
+  --color-panel: #ffffff;
+  --color-raised: #eef2fb;
+  --color-chip: #e6ecf9;
+  --color-line: #d2dae9;
+  --color-line-strong: #a9b8da;
+  --color-ink: #0d1a33;
+  --color-muted: #4a5a78;
+  --color-accent: #2c50bd;
+  --color-accent-soft: #dfe7fb;
+  --color-on-accent: #ffffff;
+  --color-ok: #13945e;
+  --color-ok-bg: #e2f5ec;
+  --color-ok-line: #9fd9bf;
+  --color-ok-ink: #0b5a39;
+  --color-warn-bg: #fbefd2;
+  --color-warn-ink: #7a5200;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  html[data-theme='light'] {
+    color-scheme: light;
+  }
+  body {
+    background: var(--color-night);
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab'], [tabindex]):focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Apparition au défilement */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}

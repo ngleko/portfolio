@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Léonce Koman — Portfolio DevSecOps</title>
+    <meta name="description" content="Portfolio de Léonce Koman, élève ingénieur à l’EPITA : DevSecOps, sécurité des infrastructures, IA appliquée à la cybersécurité et développement logiciel." />
+    <script>
+      try {
+        var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+        document.documentElement.dataset.theme = t
+        var l = localStorage.getItem('lang')
+        if (l === 'en' || l === 'fr') document.documentElement.lang = l
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
