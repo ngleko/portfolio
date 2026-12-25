@@ -9,7 +9,7 @@ export const tr = (text: Text, lang: Lang) =>
 export const ui = {
 	fr: {
 		meta: {
-			title: 'Léonce Koman — Portfolio DevSecOps',
+			title: 'Léonce Koman Portfolio DevSecOps',
 			description:
 				'Portfolio de Léonce Koman, élève ingénieur à l’EPITA : DevSecOps, sécurité des infrastructures, IA appliquée à la cybersécurité et développement logiciel.',
 		},

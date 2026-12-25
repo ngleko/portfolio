@@ -600,7 +600,7 @@ export default function App() {
 										name="pin"
 										className="size-4 text-accent"
 									/>
-									{profile.location}
+									{tr(profile.location, lang)}
 								</span>
 							</div>
 						</Reveal>
@@ -1218,7 +1218,7 @@ export default function App() {
 											{t.contact.location}
 										</dt>
 										<dd className="text-lg font-medium">
-											{profile.location}
+											{tr(profile.location, lang)}
 										</dd>
 									</div>
 								</dl>

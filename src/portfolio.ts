@@ -11,23 +11,25 @@ export const profile = {
 		'Cybersecurity engineering student · DevSecOps',
 	),
 	intro: l(
-		'En dernière année à l’EPITA (majeure Cybersécurité BuildSec), je conçois des infrastructures sécurisées décrites en code, des pipelines CI/CD qui bloquent les failles avant la production et des outils de réponse à incident appuyés par l’IA.',
-		'In my final year at EPITA (BuildSec cybersecurity major), I design secure infrastructure as code, CI/CD pipelines that stop vulnerabilities before production, and AI-assisted incident response tools.',
+		'En dernière année à l’EPITA (majeure Cybersécurité BuildSec), je conçois des infrastructures sécurisées décrites en code, des pipelines CI/CD qui bloquent les failles avant la production, et des applications IA sécurisées (LLM, RAG, agents) mises en production.',
+		'In my final year at EPITA (BuildSec cybersecurity major), I design secure infrastructure as code, CI/CD pipelines that stop vulnerabilities before production, and secure, production-ready AI applications (LLMs, RAG, agents).',
 	),
 	availability: {
-		title: l('Stage de 5 mois', '5-month internship'),
+		title: l('Stage de 5-6 mois', '5-6 month internship'),
 		from: l('à partir de février 2027', 'from February 2027'),
 		roles: [
 			'DevOps / DevSecOps',
-			l('Dev IA', 'AI development'),
-			l('IA & cybersécurité', 'AI for cybersecurity'),
+			l('Applications IA sécurisées', 'Secure AI applications'),
 		] as Text[],
 	},
-	location: 'France',
+	location: l(
+		'France (Paris ou Rennes de préférence)',
+		'France (Paris or Rennes preferred)',
+	),
 	email: 'leoncekoman113@gmail.com',
 	phone: '+33 7 43 78 83 89',
 	phoneHref: 'tel:+33743788389',
-	cv: '/Leonce_Koman_CV.pdf',
+	cv: `${import.meta.env.BASE_URL}Leonce_Koman_CV.pdf`,
 	links: {
 		github: 'https://github.com/ngleko',
 		linkedin: 'https://www.linkedin.com/in/ng-leonce-koman',
@@ -50,8 +52,8 @@ export const about = {
 		),
 	],
 	looking: l(
-		'Je cherche un stage de 5 mois à partir de février 2027, en DevOps / DevSecOps, en développement IA ou en IA appliquée à la cybersécurité, partout en France, en hybride ou sur site.',
-		'I am looking for a 5-month internship from February 2027, in DevOps / DevSecOps, AI development or AI for cybersecurity, anywhere in France, hybrid or on site.',
+		'Je recherche un stage de 5 à 6 mois à partir de février 2027 en DevOps / DevSecOps, avec une ouverture vers les applications IA sécurisées (LLM, RAG, agents) et l’IA appliquée à la cybersécurité. Mobile dans toute la France, je privilégie Paris ou Rennes, en présentiel ou en hybride.',
+		'I am looking for a 5- to 6-month internship in DevOps / DevSecOps starting in February 2027, open to secure AI applications (LLMs, RAG, agents) and AI for cybersecurity. Open to relocation anywhere in France, I primarily target Paris or Rennes, on-site or hybrid.',
 	),
 	highlights: [
 		{
@@ -177,8 +179,8 @@ export const projects: Project[] = [
 				'No inbound port exposed: remote access through WireGuard (NetBird), administration through a Guacamole bastion with MFA.',
 			),
 			l(
-				'Supervision Zabbix, SIEM Wazuh, sauvegardes Proxmox Backup Server ; provisionnement Terraform et Ansible.',
-				'Zabbix monitoring, Wazuh SIEM, Proxmox Backup Server backups; provisioning with Terraform and Ansible.',
+				'Supervision Zabbix, SIEM Wazuh, sauvegardes Proxmox Backup Server ; provisionnement Terraform et Ansible ; assistant IA interne cloisonné.',
+				'Zabbix monitoring, Wazuh SIEM, Proxmox Backup Server backups; provisioning with Terraform and Ansible; isolated internal AI assistant.',
 			),
 		],
 		tags: [
@@ -401,6 +403,58 @@ export const projects: Project[] = [
 		link: 'https://github.com/ngleko/network-intrusion-detection-ml',
 	},
 	{
+		domain: 'ia',
+		name: l(
+			'Assistant IA interne d’EpitaCorp',
+			'EpitaCorp internal AI assistant',
+		),
+		context: l(
+			'EPITA · Équipe de 3 · Mars – Déc. 2026',
+			'EPITA · Team of 3 · Mar – Dec 2026',
+		),
+		description: l(
+			'Un assistant IA auto-hébergé pour les 44 employés d’EpitaCorp, sans qu’aucune donnée ne quitte l’entreprise.',
+			'A self-hosted AI assistant for EpitaCorp’s 44 employees, with no data leaving the company.',
+		),
+		details: [
+			l(
+				'LLM local (Llama 3.2) servi par Ollama, interface Open WebUI et passerelle LiteLLM.',
+				'Local LLM (Llama 3.2) served by Ollama, Open WebUI front end and LiteLLM gateway.',
+			),
+			l(
+				'Garde-fou Llama Guard 3 sur chaque message : contenu dangereux refusé avec sa catégorie de risque ; refus par défaut si le filtre est indisponible.',
+				'Llama Guard 3 guardrail on every message: unsafe content is blocked with its risk category; fail-closed if the filter is unavailable.',
+			),
+			l(
+				'Moteur isolé dans un VLAN sans accès Internet, joignable uniquement depuis l’interface, derrière le pare-feu OPNsense.',
+				'Engine isolated in a VLAN with no Internet access, reachable only from the front end, behind the OPNsense firewall.',
+			),
+			l(
+				'Accès par SSO Keycloak avec MFA, rôles utilisateur et administrateur selon les groupes Active Directory ; HTTPS par la PKI interne.',
+				'Access through Keycloak SSO with MFA, user and admin roles mapped from Active Directory groups; HTTPS from the internal PKI.',
+			),
+			l(
+				'Clés LiteLLM à périmètre restreint, versions des conteneurs figées, fonctionnement sur processeur seul.',
+				'Scoped LiteLLM keys, pinned container versions, CPU-only inference.',
+			),
+		],
+		tags: [
+			'Ollama',
+			'Llama Guard',
+			'Open WebUI',
+			'LiteLLM',
+			'Keycloak',
+			'Active Directory',
+			'OPNsense',
+			'Docker',
+		],
+		role: l(
+			'Conception et déploiement de l’assistant, de son garde-fou et de son cloisonnement réseau.',
+			'Designed and deployed the assistant, its guardrail and its network isolation.',
+		),
+		link: 'https://github.com/ngleko/epitacorp',
+	},
+	{
 		domain: 'gouv',
 		name: 'Architecture Zero Trust',
 		context: l(
@@ -593,7 +647,7 @@ export const projects: Project[] = [
 		domain: 'sys',
 		name: '42sh',
 		context: l(
-			'EPITA · Équipe de 4 · Janv. – Avr. 2026',
+			'EPITA · Équipe de 4 · Janv. – Mars 2026',
 			'EPITA · Team of 4 · Jan – Mar 2026',
 		),
 		description: l(
@@ -911,7 +965,7 @@ export const ongoing = [
 	{
 		title: l('AWS Academy Learner Lab', 'AWS Academy Learner Lab'),
 		description: l(
-			'Pratique dans un bac à sable AWS : déploiement et sécurisation de ressources en conditions réelles.',
+			'Pratique dans une sandbox AWS : déploiement et sécurisation de ressources en conditions réelles.',
 			'Hands-on practice in an AWS sandbox: deploying and securing real resources.',
 		),
 		status: l('En cours', 'In progress'),
@@ -1098,6 +1152,9 @@ export const skillGroups: { label: L; items: SkillItem[] }[] = [
 			'LangChain',
 			'LangGraph',
 			'Ollama',
+			'Open WebUI',
+			'LiteLLM',
+			'Llama Guard',
 			'Langfuse',
 			'Captum',
 			'pandas',
@@ -1368,7 +1425,7 @@ export const timeline: {
 				title: l('AWS Academy Learner Lab', 'AWS Academy Learner Lab'),
 				place: l('AWS Academy', 'AWS Academy'),
 				detail: l(
-					'Pratique des services AWS dans un bac à sable.',
+					'Pratique des services AWS dans une sandbox.',
 					'Hands-on AWS practice in a sandbox.',
 				),
 				current: true,
