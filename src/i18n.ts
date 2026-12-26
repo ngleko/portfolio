@@ -38,7 +38,7 @@ export const ui = {
 		pipeline: {
 			kicker: 'Chaîne DevSecOps',
 			title: 'Mes outils, du commit à la supervision',
-			intro: 'Les outils que j’ai mis en œuvre dans mes cours DevOps et DevSecOps et dans mes projets, à chaque étape de la livraison.',
+			intro: 'Les outils que j’ai pratiqués dans mes cours DevSecOps et dans mes projets, à chaque étape de la livraison.',
 		},
 		about: {
 			title: 'À propos',
@@ -134,7 +134,7 @@ export const ui = {
 		pipeline: {
 			kicker: 'DevSecOps toolchain',
 			title: 'My tools, from commit to monitoring',
-			intro: 'The tools I used in my DevOps and DevSecOps courses and in my projects, at every step of delivery.',
+			intro: 'The tools I practiced in my DevSecOps courses and in my projects, at every step of delivery.',
 		},
 		about: {
 			title: 'About',

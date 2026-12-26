@@ -29,7 +29,7 @@ export const profile = {
 	email: 'leoncekoman113@gmail.com',
 	phone: '+33 7 43 78 83 89',
 	phoneHref: 'tel:+33743788389',
-	cv: `${import.meta.env.BASE_URL}Leonce_Koman_CV.pdf`,
+	cv: `${import.meta.env.BASE_URL}Leonce_Koman_CV_DevSecOps_1p.pdf`,
 	links: {
 		github: 'https://github.com/ngleko',
 		linkedin: 'https://www.linkedin.com/in/ng-leonce-koman',
@@ -259,8 +259,8 @@ export const projects: Project[] = [
 		domain: 'ia',
 		name: 'SRE/SOC Assistant',
 		context: l(
-			'Projet individuel · Issu du hackathon OVHcloud · Depuis Déc. 2026',
-			'Solo project · Born at the OVHcloud hackathon · Since Dec 2026',
+			"Projet individuel · Issu d'un hackathon OVHcloud · Depuis Déc. 2026",
+			'Solo project · Born from an OVHcloud hackathon · Since Dec 2026',
 		),
 		description: l(
 			'Un copilote de réponse à incident pour SOC, avec un LLM local et une validation humaine obligatoire avant toute action.',
