@@ -279,6 +279,10 @@ export const projects: Project[] = [
 				'Agent LangGraph sur Ollama, avec validation humaine et journal d’audit.',
 				'LangGraph agent on Ollama, with human approval and an audit log.',
 			),
+			l(
+				'CI/CD GitHub Actions : tests sur Python 3.12 et 3.13, quality gate SonarQube Cloud sans secret stocké (OIDC), releases signées avec cosign et provenance SLSA.',
+				'GitHub Actions CI/CD: tests on Python 3.12 and 3.13, SonarQube Cloud quality gate with no stored secret (OIDC), releases signed with cosign and SLSA provenance.',
+			),
 		],
 		tags: ['Wazuh', 'LangGraph', 'Ollama', 'MITRE ATT&CK', 'Python'],
 		link: 'https://github.com/ngleko/sre-soc-assistant',
@@ -992,6 +996,7 @@ export const pipeline: { name: L; tools: string[] }[] = [
 		tools: [
 			'gitleaks',
 			'Semgrep',
+			'SonarQube',
 			'hadolint',
 			'Checkov',
 			'ESLint',
@@ -1226,6 +1231,7 @@ export const skillGroups: { label: L; items: SkillItem[] }[] = [
 			s('ESLint'),
 			s('Prettier'),
 			s('Ruff'),
+			s('SonarQube Cloud'),
 			s('clang-format / clang-tidy'),
 			s('cppcheck'),
 			s('AddressSanitizer'),
