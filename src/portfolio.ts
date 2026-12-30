@@ -1250,12 +1250,10 @@ export const spokenLanguages = [
 	{
 		name: l('Français', 'French'),
 		level: l('Langue maternelle', 'Native'),
-		score: 5,
 	},
 	{
 		name: l('Anglais', 'English'),
-		level: l('B1 · intermédiaire', 'B1 · intermediate'),
-		score: 3,
+		level: l('B2 · intermédiaire avancé', 'B2 · upper intermediate'),
 	},
 ]
 

@@ -1001,17 +1001,6 @@ export default function App() {
 												{tr(sl.level, lang)}
 											</p>
 										</div>
-										<div
-											className="mt-3 flex gap-1.5"
-											aria-hidden="true"
-										>
-											{[1, 2, 3, 4, 5].map((n) => (
-												<span
-													key={n}
-													className={`h-2 flex-1 rounded-full ${n <= sl.score ? 'bg-accent' : 'bg-line'}`}
-												/>
-											))}
-										</div>
 									</li>
 								))}
 							</ul>
