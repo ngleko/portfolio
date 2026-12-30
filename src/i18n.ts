@@ -134,7 +134,7 @@ export const ui = {
 		pipeline: {
 			kicker: 'DevSecOps toolchain',
 			title: 'My tools, from commit to monitoring',
-			intro: 'The tools I practiced in pprojects and labs throughout my DevSecOps journey, at every stage of the delivery process.',
+			intro: 'The tools I practiced in projects and labs throughout my DevSecOps journey, at every stage of the delivery process.',
 		},
 		about: {
 			title: 'About',
