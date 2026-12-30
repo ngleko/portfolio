@@ -38,7 +38,7 @@ export const ui = {
 		pipeline: {
 			kicker: 'Chaîne DevSecOps',
 			title: 'Mes outils, du commit à la supervision',
-			intro: 'Les outils que j’ai pratiqués dans mes cours DevSecOps et dans mes projets, à chaque étape de la livraison.',
+			intro: 'Les outils que j’ai pratiqués dans mes labs et projets durant mon parcours DevSecOps , à chaque étape de la livraison.',
 		},
 		about: {
 			title: 'À propos',
@@ -69,7 +69,7 @@ export const ui = {
 		},
 		skills: {
 			title: 'Compétences',
-			intro: 'Les outils et langages que j’ai utilisés en projet et en TP, classés par domaine.',
+			intro: 'Les langages et outils que j’ai pratiqués en projets et en labs, classés par domaine.',
 			learning: 'en cours',
 			languages: 'Langues',
 			soft: 'Savoir-être en pratique',
@@ -134,7 +134,7 @@ export const ui = {
 		pipeline: {
 			kicker: 'DevSecOps toolchain',
 			title: 'My tools, from commit to monitoring',
-			intro: 'The tools I practiced in my DevSecOps courses and in my projects, at every step of delivery.',
+			intro: 'The tools I practiced in pprojects and labs throughout my DevSecOps journey, at every stage of the delivery process.',
 		},
 		about: {
 			title: 'About',
@@ -165,7 +165,7 @@ export const ui = {
 		},
 		skills: {
 			title: 'Skills',
-			intro: 'The tools and languages I used in projects and labs, grouped by area.',
+			intro: 'The languages and tools I practiced in projects and labs, grouped by area.',
 			learning: 'learning',
 			languages: 'Languages',
 			soft: 'Soft skills in practice',
